@@ -1,0 +1,7 @@
+[Unit]
+Description=OMSZ Exchange levelek tovabbitasa Gmailbe
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/angyal/dat/prog/python/omsz-forward-script
+ExecStart=/home/angyal/dat/prog/python/omsz-forward-script/venv/bin/python3 /home/angyal/dat/prog/python/omsz-forward-script/omsz_forward_script.py
